@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia DFA Studio",
+  "description": "Luxury 3D Deterministic Finite Automaton simulator and cinema presentation studio with studio voiceover, synced subtitles, and 1-click HD video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
